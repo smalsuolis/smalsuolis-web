@@ -55,7 +55,7 @@ const Footer = () => {
               </ColLink>
               <ColLink
                 as="a"
-                href="https://lkmp.alisas.lt/static/lkmp-data.geojson.zip"
+                href="https://lkmp.alisas.lt/static/mvis-lk-data.geojson.zip"
                 target="_blank"
                 rel="noreferrer"
               >
